@@ -93,5 +93,13 @@ Ver `experimentos/INSTRUCCIONES.md` para el orden y los parámetros de cada paso
 Enlace de consulta (Overleaf, View Link): *(agregar aquí)*
 
 ## Licencia y datos
-No se publican contraseñas ni credenciales. Ver `data/` para rutas de descarga de corpus
-y modelos cuando no puedan incluirse directamente por tamaño o licencia.
+@inproceedings{ziemski-etal-2016-united,
+    title = "The United Nations Parallel Corpus v1.0",
+    author = "Ziemski, Micha{\l} and Junczys-Dowmunt, Marcin and Pouliquen, Bruno",
+    booktitle = "Proceedings of LREC'16",
+    year = "2016",
+    address = "Portoro{\v{z}}, Slovenia",
+    publisher = "European Language Resources Association (ELRA)",
+    url = "https://www.aclweb.org/anthology/L16-1561",
+    pages = "3530--3534",
+}
