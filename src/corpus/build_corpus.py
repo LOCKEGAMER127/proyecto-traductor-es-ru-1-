@@ -94,7 +94,7 @@ def main():
     log["cantidad_tras_filtro_longitud"] = len(filtrados)
     print(f"  -> {len(filtrados)} pares tras filtrar por longitud.")
 
-    # --- Split 80/10/10 SIN fuga: se baraja una sola vez y se corta ---
+    # --- Split 128000/1000/1000 SIN fuga: se baraja una sola vez y se corta ---
     random.shuffle(filtrados)
     n_test = min(args.test_size, max(100, int(0.1 * len(filtrados))))
     n_val = min(args.val_size, max(100, int(0.1 * len(filtrados))))

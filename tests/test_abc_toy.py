@@ -42,7 +42,7 @@ def main():
 
     error = funcion_esfera(mejor_x)
     assert error < 0.5, f"ABC no convergio lo suficiente (error={error:.4f}). Revisar abc_optimizer.py."
-    print("\n✅ El algoritmo ABC converge correctamente sobre un problema conocido.")
+    print("\nEl algoritmo ABC converge correctamente sobre un problema conocido.")
 
 
 if __name__ == "__main__":

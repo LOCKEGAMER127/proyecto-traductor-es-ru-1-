@@ -8,10 +8,6 @@ clásicos (reglas, modelo ajustado tipo NMT/estadístico, y ejemplo/memoria de t
 cuya combinación y parámetros de decodificación se optimizan mediante el algoritmo
 **ABC (Artificial Bee Colony)**.
 
-## Integrantes
-- Nombre completo — correo — matrícula
-- Nombre completo — correo — matrícula
-
 ## Idioma de destino
 Ruso (es → ru)
 
@@ -62,7 +58,7 @@ python -m tests.test_abc_toy
 
 ### 3. Ajustar el modelo base
 ```bash
-python src/modelo/finetune.py
+
 ```
 
 ### 3. Ejecutar la interfaz de escritorio
@@ -103,5 +99,13 @@ Ver `experimentos/INSTRUCCIONES.md` para el orden y los parámetros de cada paso
 Enlace de consulta (Overleaf, View Link): *(agregar aquí)*
 
 ## Licencia y datos
-No se publican contraseñas ni credenciales. Ver `data/` para rutas de descarga de corpus
-y modelos cuando no puedan incluirse directamente por tamaño o licencia.
+@inproceedings{ziemski-etal-2016-united,
+    title = "The United Nations Parallel Corpus v1.0",
+    author = "Ziemski, Micha{\l} and Junczys-Dowmunt, Marcin and Pouliquen, Bruno",
+    booktitle = "Proceedings of LREC'16",
+    year = "2016",
+    address = "Portoro{\v{z}}, Slovenia",
+    publisher = "European Language Resources Association (ELRA)",
+    url = "https://www.aclweb.org/anthology/L16-1561",
+    pages = "3530--3534",
+}

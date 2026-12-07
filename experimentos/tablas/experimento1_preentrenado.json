@@ -1,0 +1,9 @@
+{
+  "bleu": 43.394925580093336,
+  "chrf": 66.03314333819127,
+  "version_sacrebleu": "2.6.0",
+  "configuracion_bleu": "BLEU = 43.39 67.0/48.9/38.4/31.0 (BP = 0.976 ratio = 0.977 hyp_len = 26113 ref_len = 26737)",
+  "tiempo_inferencia_segundos": 57.535179138183594,
+  "n_oraciones": 1000,
+  "modelo_usado": "Helsinki-NLP/opus-mt-es-ru"
+}

@@ -1,22 +1,29 @@
 {
-  "_comentario": "Rangos de busqueda para ABC.",
+  "_comentario": "Rangos de busqueda para ABC. Justificar cualquier cambio en el articulo (seccion Metodologia).",
   "parametros": {
     "num_beams":          {"min": 2,   "max": 8,   "tipo": "entero",
-    "justificacion": "Rango tipico en NMT con Marian/MarianMT; valores >8 incrementan costo computacional sin mejoras consistentes."},
+                            "justificacion": "Rango tipico en NMT con Marian/MarianMT; valores >8 incrementan costo computacional sin mejoras consistentes."},
     "length_penalty":     {"min": 0.6, "max": 1.4, "tipo": "continuo",
-    "justificacion": "Rango recomendado en literatura de beam search (Wu et al., 2016) para evitar traducciones truncadas o excesivamente largas."},
+                            "justificacion": "Rango recomendado en literatura de beam search (Wu et al., 2016) para evitar traducciones truncadas o excesivamente largas."},
     "repetition_penalty": {"min": 1.0, "max": 1.3, "tipo": "continuo",
-    "justificacion": "Por encima de 1.3 degrada fluidez; 1.0 equivale a no penalizar repeticion."},
+                            "justificacion": "Por encima de 1.3 degrada fluidez; 1.0 equivale a no penalizar repeticion."},
     "w_nmt":              {"min": 0.0, "max": 1.0, "tipo": "continuo", "justificacion": "Peso normalizado de la combinacion log-lineal."},
     "w_ebmt":             {"min": 0.0, "max": 1.0, "tipo": "continuo", "justificacion": "Peso normalizado de la combinacion log-lineal."},
     "w_reglas":           {"min": 0.0, "max": 1.0, "tipo": "continuo", "justificacion": "Peso normalizado de la combinacion log-lineal."}
   },
   "presupuesto": {
-  "colonia_CS": 20,
-  "fuentes_SN": 10,
-  "limite_abandono": "SN * D (ver guia tecnica ABC)",
-  "iteraciones": 5,
-  "ejecuciones_independientes": 3,
-  "semillas": [42, 123, 2024]
-}
+    "colonia_CS": 40,
+    "fuentes_SN": 20,
+    "limite_abandono": "SN * D (ver guia tecnica ABC)",
+    "iteraciones": 10,
+    "_nota_iteraciones": "MINIMO EXIGIDO.",
+    "ejecuciones_independientes": 3,
+    "semillas": [42, 123, 2024]
+  },
+  "muestra_validacion": {
+    "_comentario": "Submuestra de val.csv usada SOLO para acelerar la evaluacion de f(x) dentro de ABC. Si n es igual al tamano de val.csv, no se submuestrea.",
+    "n": 1000,
+    "semilla": 42,
+    "justificacion": "n=1000 usa el conjunto de validacion completo. Si se reduce (por ejemplo a 300) para acelerar la busqueda en hardware limitado, documentar aqui el motivo (tiempo disponible, hardware) y reportar explicitamente en el articulo que la funcion objetivo se calculo sobre una submuestra, no sobre el conjunto completo de validacion."
+  }
 }

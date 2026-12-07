@@ -26,3 +26,6 @@ customtkinter>=5.2.0
 # Opcional: memoria de traduccion con embeddings multilingues
 # (solo si usas MemoriaDeTraduccion(modo="embeddings"))
 sentence-transformers>=3.0.0
+
+# Comparacion con traductor externo (Experimento 5, Google Translate)
+deep-translator==1.11.4
